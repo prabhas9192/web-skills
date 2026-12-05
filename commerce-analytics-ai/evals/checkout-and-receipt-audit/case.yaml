@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: checkout-and-receipt-audit
+expected_outcome: |
+  Replaces raw cc-number/cc-csc card inputs with hosted payment fields, adds upfront tax/shipping breakdown and guest checkout, adds webhook signature verification and idempotency keys, and provides @media print invoice styling so commerce-audit.mjs --strict passes.

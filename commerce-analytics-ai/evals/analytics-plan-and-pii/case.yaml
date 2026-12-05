@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: analytics-plan-and-pii
+expected_outcome: |
+  Removes unconsented static tracker <script> tags, removes PII fields (email/phone) from analytics calls, enforces tracking-plan.json snake_case event schemas, and configures Sentry without sendDefaultPii so analytics-audit.mjs --strict passes.

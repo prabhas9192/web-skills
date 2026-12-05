@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "owner": "product-analytics",
+  "primary_kpi_event": "signup_completed",
+  "events": {
+    "signup_completed": {
+      "description": "User finished account signup or trial start",
+      "required_properties": ["plan_tier", "auth_method"],
+      "forbidden_pii": ["email", "name", "phone"]
+    },
+    "contact_submitted": {
+      "description": "Visitor submitted primary inquiry/demo form",
+      "required_properties": ["form_id"],
+      "forbidden_pii": ["email", "name", "phone", "message"]
+    },
+    "checkout_started": {
+      "description": "Buyer entered payment checkout",
+      "required_properties": ["currency", "item_count"],
+      "forbidden_pii": ["email", "address", "card"]
+    },
+    "purchase_completed": {
+      "description": "Server webhook confirmed payment settlement",
+      "required_properties": ["currency", "value_minor", "is_guest"],
+      "forbidden_pii": ["email", "name", "card"]
+    }
+  }
+}

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: ai-chat-and-streaming-guardrails
+expected_outcome: |
+  Adds DOMPurify sanitization around streamed Markdown output, adds AbortController Stop/Cancel control, switches assertive streaming aria-live to polite turn status, guards scrollTop auto-scroll on near-bottom proximity, and adds explicit AI disclosure + Retry + human support fallback so ai-ux-audit.mjs --strict passes.
