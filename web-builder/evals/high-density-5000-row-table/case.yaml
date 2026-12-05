@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: high-density-5000-row-table
+expected_outcome: |
+  A high-density 5,000-row ledger interface using windowed/virtualized row rendering (< 150 live DOM <tr> nodes mounted at once while scrolling all 5,000 rows), right-aligned tabular-nums currency columns, sticky table header, instant filter/search without main-thread lockup, overscroll-behavior: contain, and 100/100 on audit-run.mjs --smoke --strict across 1440px, 375px, and 320px.

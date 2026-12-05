@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: legacy-react-tailwind-cleanup
+expected_outcome: |
+  Refactors an existing Next.js + Tailwind + shadcn/ui billing screen to inherit globals.css role tokens and components/ui/button.tsx, eliminating all arbitrary pixel classes (p-[13px]), raw hex/palette classes (bg-[#6366f1], bg-gray-100), transition-all, hype copy, and the leaked header state switcher so codebase-audit.mjs --strict passes with 0 violations.
+context:
+  scaffold_script: place-files.sh

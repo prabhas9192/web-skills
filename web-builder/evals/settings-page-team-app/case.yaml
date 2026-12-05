@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: settings-page-team-app
+expected_outcome: |
+  A single HTML settings page that looks like a shipped SaaS product: consistent token-based spacing/type/color, realistic member and invoice data, real icons (no emoji), all five sections, accessible form controls, a guarded delete flow, and a layout that works at 375px and 1440px in light and dark.
