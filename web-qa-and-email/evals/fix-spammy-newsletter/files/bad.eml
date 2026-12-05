@@ -1,0 +1,7 @@
+From: noreply@shop.example
+To: a@b.example
+Subject: HUGE SALE NOW!!
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+
+<html><head><link rel="stylesheet" href="https://x.example/s.css"></head><body><div style="display:flex;width:800px"><img src="http://x.example/hero.png"><a href="https://bit.ly/abc">click here</a><a href="https://evil.example/x">https://shop.example/account</a><p>Woohoo!</p></div></body></html>

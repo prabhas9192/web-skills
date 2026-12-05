@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: e2e-and-load-smoke
+expected_outcome: |
+  Generates Playwright critical-flow tests (empty submit guard, value retention, dialog Escape, same-site links) with e2e-scaffold.mjs and verifies Staging health with smoke-load.mjs without unhandled errors.

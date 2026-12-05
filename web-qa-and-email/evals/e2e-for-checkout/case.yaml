@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: e2e-for-checkout
+expected_outcome: |
+  A Playwright spec targeting the real submit button (Complete purchase), testing empty-submit validation with input preserved, a fixme'd or filled happy path with test data, focus visibility, and an explanation of what still needs a real backend or manual check.
+context:
+  scaffold_script: place-files.sh

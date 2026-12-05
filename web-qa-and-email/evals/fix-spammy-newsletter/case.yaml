@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: fix-spammy-newsletter
+expected_outcome: |
+  A rebuilt marketing email that email-lint.mjs --marketing passes with zero failures: table layout ≤600px, alt text, https images, preheader, dark-mode meta, real unsubscribe link and postal address, no shortener or mismatched links, calm subject.
+context:
+  scaffold_script: place-files.sh

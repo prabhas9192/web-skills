@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="supported-color-schemes" content="light dark">
+<meta name="x-apple-disable-message-reformatting">
+<title>Reset your password</title>
+<style>
+  :root { color-scheme: light dark; supported-color-schemes: light dark; }
+  body { margin: 0; padding: 0; }
+  @media (max-width: 620px) { .container { width: 100% !important; } .px { padding-left: 20px !important; padding-right: 20px !important; } }
+  @media (prefers-color-scheme: dark) {
+    .bg { background: #141517 !important; } .card { background: #1f2124 !important; }
+    .text { color: #eef0f3 !important; } .muted { color: #a3a8af !important; }
+  }
+</style>
+</head>
+<body class="bg" style="margin:0;padding:0;background:#f6f7f8;">
+  <!-- Preheader: shown in the inbox preview, hidden in the email -->
+  <div class="preheader" style="display:none;max-height:0;overflow:hidden;mso-hide:all;font-size:1px;line-height:1px;color:#f6f7f8;">
+    This link expires in 30 minutes. If you didn't ask for a reset, you can ignore this email.
+  </div>
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="bg" style="background:#f6f7f8;">
+    <tr><td align="center" style="padding:32px 12px;">
+      <table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" class="container card" style="width:600px;max-width:600px;background:#ffffff;border-radius:12px;">
+        <tr><td class="px" style="padding:32px 40px 8px;">
+          <img src="https://example.com/email/logo@2x.png" width="120" height="32" alt="Kestrel" style="display:block;border:0;">
+        </td></tr>
+        <tr><td class="px text" style="padding:16px 40px 0;font:600 22px/30px -apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#171a20;">
+          Reset your password
+        </td></tr>
+        <tr><td class="px text" style="padding:12px 40px 0;font:400 16px/24px -apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#171a20;">
+          We got a request to reset the password for <strong>priya@northwind.example</strong>. This link works once and expires in 30 minutes.
+        </td></tr>
+        <tr><td class="px" style="padding:24px 40px;">
+          <!-- Bulletproof button -->
+          <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>
+            <td bgcolor="#0f766e" style="border-radius:8px;">
+              <a href="https://example.com/reset?token=REPLACE" style="display:inline-block;padding:14px 24px;font:600 16px/20px -apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#ffffff;text-decoration:none;border-radius:8px;">Reset password</a>
+            </td>
+          </tr></table>
+        </td></tr>
+        <tr><td class="px muted" style="padding:0 40px 32px;font:400 14px/22px -apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#4f5764;">
+          If you didn't request this, ignore this email — your password won't change.
+          Button not working? Paste this link into your browser:<br>
+          <a href="https://example.com/reset?token=REPLACE" style="color:#0f766e;word-break:break-all;">https://example.com/reset?token=REPLACE</a>
+        </td></tr>
+      </table>
+      <table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" class="container" style="width:600px;max-width:600px;">
+        <tr><td class="px muted" style="padding:20px 40px;font:400 12px/18px -apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#6b7482;text-align:center;">
+          Kestrel Labs Ltd · 221 Harbour Road, Suite 4 · Bristol BS1 5TX, UK<br>
+          You're receiving this because a password reset was requested for your account.
+        </td></tr>
+      </table>
+    </td></tr>
+  </table>
+</body>
+</html>

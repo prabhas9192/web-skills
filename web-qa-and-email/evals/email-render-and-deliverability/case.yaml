@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: email-render-and-deliverability
+expected_outcome: |
+  Fixes marketing/transactional email templates to keep payload under 102 KB (no Gmail clipping), add color-scheme dark-mode hints, replace flex/grid email layout with tables/inline CSS, add preheader + image alt/dimensions, use HTTPS links, and include one-click unsubscribe + RFC 8058 headers so email-lint.mjs --marketing --strict passes.
