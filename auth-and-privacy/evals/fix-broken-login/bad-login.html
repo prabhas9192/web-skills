@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><title>Login</title><script src="https://www.googletagmanager.com/gtag/js?id=G-X"></script></head><body>
+<form id="login" method="get" action="/session">
+  <input name="email" type="text" autocomplete="off" placeholder="Email">
+  <input name="password" type="password" autocomplete="off" maxlength="16" onpaste="return false">
+  <button>Log in</button>
+</form>
+<form id="signup" action="/signup" method="post"><h2>Create account</h2>
+  <input type="email" name="email" autocomplete="email">
+  <input type="password" name="pw" autocomplete="new-password">
+  <input type="password" name="pw2" autocomplete="new-password">
+  <label><input type="checkbox" name="newsletter" checked> Send me offers</label>
+  <button>Sign up</button>
+</form></body></html>

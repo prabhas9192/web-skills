@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: data-rights-and-deletion
+expected_outcome: |
+  Implements POST/DELETE account deletion, JSON/CSV data export, correction & grievance/DPO contact disclosure, cookie category/withdrawal list, and server-side RBAC enforcement so privacy-rights-audit.mjs --strict passes.

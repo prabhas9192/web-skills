@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: fix-broken-login
+expected_outcome: |
+  bad-login.html fixed so auth-audit.mjs reports no failures: POST form, correct autocomplete tokens, paste allowed, no short maxlength, forgot-password link, unticked marketing box, labels, no analytics on the auth page.
+context:
+  scaffold_script: place-files.sh
