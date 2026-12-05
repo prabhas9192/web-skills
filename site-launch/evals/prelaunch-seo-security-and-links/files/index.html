@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <title>Relay</title>
+  <!-- Missing: description, canonical, icon, og:*, twitter:card, JSON-LD, CSP -->
+  <script src="https://cdn.example.invalid/widget.js" defer></script>
+  <style>
+    :root { --bg: #141517; --surface: #1d1f23; --text: #f3f4f6; --text-2: #a0a6b2; --scroll-thumb: rgb(255 255 255 / 0.25); color-scheme: dark; background: var(--bg); color: var(--text); }
+    html { scroll-padding-top: 72px; scrollbar-gutter: stable; }
+    @supports selector(::-webkit-scrollbar) { ::-webkit-scrollbar { width: 8px; height: 8px; } ::-webkit-scrollbar-track { background: transparent; } ::-webkit-scrollbar-thumb { background: var(--scroll-thumb); border-radius: 9999px; border: 2px solid transparent; background-clip: padding-box; } }
+    body { margin: 0; padding: 1.5rem; font: 400 1rem/1.5 system-ui, sans-serif; }
+  </style>
+</head>
+<body>
+  <main id="app">
+    <img src="missing-preview.png" alt="Dashboard preview" width="800" height="450">
+  </main>
+  <footer>
+    <a href="missing-privacy.html">FAQ</a>
+  </footer>
+  <script>
+    document.getElementById('app').insertAdjacentHTML('afterbegin', '<h2>Workspace telemetry</h2><p>Monthly queue metrics.</p>');
+  </script>
+</body>
+</html>

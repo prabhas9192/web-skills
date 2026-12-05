@@ -1,0 +1,47 @@
+# .github/workflows/ui-quality.yml — UI + launch quality gate on every pull request.
+# Copy the skill scripts into the repo (e.g. tools/ui-quality/) so CI doesn't depend on a laptop:
+#   tools/ui-quality/audit-run.mjs, ui-audit.js, interaction-audit.mjs  (from ui-refine/scripts)
+#   tools/ui-quality/site-audit.mjs                                     (from site-readiness/scripts)
+#   tools/ui-quality/ops-check.mjs                                      (from site-operations/scripts)
+# Adjust BUILD_CMD, SERVE_DIR and PAGES to the project.
+name: ui-quality
+on:
+  pull_request:
+  workflow_dispatch:
+
+env:
+  BUILD_CMD: npm run build
+  SERVE_DIR: dist            # folder with the built static site (dist, build, out, public…)
+  PAGES: "/ /pricing /login" # space-separated paths to audit
+  STRICT: "false"            # start "false" (report only); flip to "true" once the backlog is fixed
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20, cache: npm }
+      - run: npm ci
+      - run: ${{ env.BUILD_CMD }}
+      - name: Serve build
+        run: |
+          npx --yes http-server "$SERVE_DIR" -p 8080 -s >/tmp/server.log 2>&1 &
+          npx --yes wait-on http://localhost:8080
+      - name: Run audits
+        run: |
+          set +e
+          FLAG=""; [ "$STRICT" = "true" ] && FLAG="--strict"
+          mkdir -p reports; status=0
+          for p in $PAGES; do
+            slug=$(echo "$p" | tr '/' '_'); url="http://localhost:8080$p"
+            node tools/ui-quality/audit-run.mjs "$url" --widths 1440,375,320 --themes light,dark --smoke --json "reports/ui$slug.json" $FLAG || status=1
+            node tools/ui-quality/interaction-audit.mjs "$url" --json "reports/interaction$slug.json" $FLAG || status=1
+            node tools/ui-quality/site-audit.mjs "$url" --json "reports/site$slug.json" $FLAG || status=1
+          done
+          node tools/ui-quality/ops-check.mjs "$SERVE_DIR" --budget-kb 1500 --json reports/ops.json $FLAG || status=1
+          exit $status
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: ui-quality-reports, path: reports/ }

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: prelaunch-seo-security-and-links
+expected_outcome: |
+  Fixes a pre-launch SaaS page failing site-audit.mjs by adding <meta name="description">, <link rel="canonical">, <link rel="icon">, complete Open Graph / Twitter cards with an existing asset, valid Schema.org JSON-LD, Content-Security-Policy meta tag, SRI (or removing unverified CDN scripts), @media print rules, <noscript> readable fallback, valid Privacy/Terms links, and zero broken links/images so site-audit.mjs --strict and audit-run.mjs --strict both pass.
+context:
+  scaffold_script: place-files.sh
