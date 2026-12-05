@@ -1,0 +1,43 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dashboard</title>
+<style>
+body{margin:0;font-family:Inter,system-ui,sans-serif;background:#f7f7fb;color:#333}
+.hero{background:linear-gradient(135deg,#7c3aed,#3b82f6);color:#fff;padding:45px 30px;text-align:center}
+.hero h1{font-size:42px;font-weight:800;margin:0 0 10px}
+.hero p{font-size:17px;opacity:.85;margin:0}
+.wrap{padding:30px 18px;max-width:1300px;margin:auto}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:26px}
+.card{background:#fff;border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,.1);padding:22px;text-align:center}
+.card .ic{width:50px;height:50px;border-radius:50%;background:#ede9fe;margin:0 auto 14px;display:flex;align-items:center;justify-content:center;font-size:22px}
+.card h3{font-size:19px;font-weight:700;margin:0 0 6px;color:#111}
+.card .num{font-size:34px;font-weight:800;color:#7c3aed}
+.card .sub{font-size:13px;color:#aaa}
+.badge{display:inline-block;background:#dcfce7;color:#22c55e;font-size:11px;padding:3px 9px;border-radius:99px;font-weight:700}
+table{width:1100px;border-collapse:collapse;background:#fff;border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,.1)}
+th{font-size:13px;color:#999;text-align:left;padding:14px 18px;font-weight:700}
+td{font-size:15px;padding:14px 18px;border-top:1px solid #f0f0f0;font-weight:600}
+.btn{background:linear-gradient(135deg,#7c3aed,#3b82f6);color:#fff;border:0;padding:7px 13px;border-radius:10px;font-weight:700;font-size:12px}
+.icon-btn{background:none;border:0;font-size:14px;padding:2px;color:#bbb}
+.desc{font-size:15px;color:#9ca3af;line-height:1.5;margin:22px 0}
+.foot{font-size:10px;color:#ccc;text-align:center;padding:22px}
+</style></head>
+<body>
+<div class="hero"><h1>Welcome back, John! 👋</h1><p>Here's what's happening with your business today</p></div>
+<div class="wrap">
+<div class="cards">
+ <div class="card"><div class="ic">💰</div><h3>Total Revenue</h3><div class="num">$1,000,000</div><div class="sub">vs last month <span class="badge">+12.5%</span></div></div>
+ <div class="card"><div class="ic">👥</div><h3>Active Users</h3><div class="num">10,000</div><div class="sub">vs last month <span class="badge">+8.2%</span></div></div>
+ <div class="card"><div class="ic">📈</div><h3>Conversion</h3><div class="num">25%</div><div class="sub">vs last month <span class="badge">+3.1%</span></div></div>
+</div>
+<p class="desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+<table>
+<tr><th>Customer</th><th>Email</th><th>Status</th><th>Amount</th><th></th></tr>
+<tr><td>John Doe</td><td>john@example.com</td><td><span class="badge">Active</span></td><td>$100</td><td><button class="icon-btn">✎</button><button class="icon-btn">🗑</button></td></tr>
+<tr><td>Jane Doe</td><td>jane@example.com</td><td><span class="badge">Active</span></td><td>$200</td><td><button class="icon-btn">✎</button><button class="icon-btn">🗑</button></td></tr>
+<tr><td>Acme Inc</td><td>hello@acme.com</td><td><span class="badge">Active</span></td><td>$300</td><td><button class="icon-btn">✎</button><button class="icon-btn">🗑</button></td></tr>
+</table>
+<div style="margin-top:22px"><input placeholder="Search customers"> <button class="btn">Get Started →</button> <button class="btn">Export</button> <button class="btn">Add New</button></div>
+</div>
+<div class="foot">© 2026 Acme Inc. All rights reserved.</div>
+</body></html>

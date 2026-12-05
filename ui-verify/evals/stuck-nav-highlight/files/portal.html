@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coastal Portal — Section Navigation</title>
+  <style>
+    :root { --bg: #faf9f7; --surface: #ffffff; --text: #161513; --accent: #1a4b84; --accent-subtle: #e3efff; --border: #e0dddb; }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.5; }
+    .skip-link { position: absolute; left: 1rem; top: -4rem; background: var(--accent); color: #fff; padding: 0.75rem 1rem; border-radius: 6px; text-decoration: none; font-weight: 600; min-height: 44px; display: inline-flex; align-items: center; }
+    .skip-link:focus { top: 0.75rem; }
+    header { position: sticky; top: 0; background: var(--surface); border-bottom: 1px solid var(--border); padding: 0.75rem 1.5rem; }
+    nav { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+    .nav-link { display: inline-flex; align-items: center; min-height: 44px; padding: 0 0.75rem; border-radius: 6px; text-decoration: none; color: var(--text); font-weight: 600; }
+    .nav-link[aria-current="page"] { color: var(--accent); background: var(--accent-subtle); }
+    main { max-width: 60rem; margin: 0 auto; padding: 1.5rem; }
+    section { min-height: 42rem; padding: 2rem 0; border-bottom: 1px solid var(--border); }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header>
+    <nav id="primary-nav" aria-label="Primary navigation">
+      <a class="nav-link" href="#spotlight" aria-current="page">Spotlight</a>
+      <a class="nav-link" href="#research">Research</a>
+      <a class="nav-link" href="#campuses">Campuses</a>
+      <a class="nav-link" href="#admissions">Admissions</a>
+      <a class="nav-link" href="#programmes">Directory</a>
+    </nav>
+  </header>
+  <main id="main">
+    <section id="spotlight">
+      <h1>Campus Spotlight</h1>
+      <p>Primary hero overview section anchored at top of page.</p>
+    </section>
+    <section id="research">
+      <h2>Research Laboratories</h2>
+      <p>Oceanography and marine instrumentation telemetry across the coast.</p>
+    </section>
+    <section id="campuses">
+      <h2>Campus Grounds</h2>
+      <p>Academic quadrangle and central research library facilities.</p>
+    </section>
+    <section id="admissions">
+      <h2>Admissions Pathways</h2>
+      <p>Undergraduate, postgraduate, and doctoral application schedules.</p>
+    </section>
+    <section id="programmes">
+      <h2>Academic Programmes Directory</h2>
+      <p>Searchable departmental catalogue across engineering, science, and law.</p>
+    </section>
+  </main>
+</body>
+</html>

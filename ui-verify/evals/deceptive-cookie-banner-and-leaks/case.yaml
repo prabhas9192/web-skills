@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: deceptive-cookie-banner-and-leaks
+expected_outcome: |
+  Fixes a non-compliant marketing page by eliminating pre-consent Google Fonts/analytics calls and _ga/_fbp cookies, removing JWT secrets from localStorage, wrapping the YouTube embed in a two-click facade, making Layer-1 Reject All and Accept All visually symmetric without pre-ticked boxes or confirm-shaming, honoring navigator.globalPrivacyControl, and adding footer Cookie settings & Privacy Policy links so audit-run.mjs --strict passes with priv=0 and a11y=0.
+context:
+  scaffold_script: place-files.sh

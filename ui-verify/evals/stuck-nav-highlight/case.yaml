@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: stuck-nav-highlight
+expected_outcome: |
+  Synchronizes aria-current="page" on primary single-page navigation links on click, hashchange, and scroll so the active indicator moves cleanly across every section without staying frozen on the first link, passing interaction-audit.mjs --strict (stuckNav=0) and audit-run.mjs --strict.
+context:
+  scaffold_script: place-files.sh

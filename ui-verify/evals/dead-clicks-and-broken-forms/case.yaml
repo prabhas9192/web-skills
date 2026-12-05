@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: dead-clicks-and-broken-forms
+expected_outcome: |
+  Fixes all dead buttons, untyped <button> inside <form>, <input type="number"> misuse on postal/card fields, missing autocomplete tokens, premature 1st-keystroke email scolding, form.reset() wiping valid input on error, and URL/Back-button tab sync so both audit-run.mjs --strict and interaction-audit.mjs --strict exit 0.
+context:
+  scaffold_script: place-files.sh

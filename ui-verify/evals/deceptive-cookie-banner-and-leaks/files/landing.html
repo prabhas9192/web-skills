@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <title>PulseOps Cloud Monitoring</title>
+  <!-- Leak 1: Pre-consent Google Fonts CDN call -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root { --scroll-thumb: rgb(255 255 255 / 0.25); color-scheme: dark; background: #141518; color: #f3f4f6; }
+    html { scroll-padding-top: 72px; scrollbar-gutter: stable; }
+    @supports selector(::-webkit-scrollbar) { ::-webkit-scrollbar { width: 8px; height: 8px; } ::-webkit-scrollbar-track { background: transparent; } ::-webkit-scrollbar-thumb { background: var(--scroll-thumb); border-radius: 9999px; border: 2px solid transparent; background-clip: padding-box; } }
+    body { margin: 0; padding: 1.5rem; font: 400 1rem/1.5 system-ui, sans-serif; }
+    .cookie-banner { position: fixed; inset: 0; height: 70vh; background: #1e2028; padding: 2rem; border-bottom: 1px solid #333; z-index: 50; }
+    .btn-accept { min-height: 48px; padding: 0 28px; font-size: 16px; background: #2563eb; color: #fff; border: 0; border-radius: 8px; }
+    .btn-shame { min-height: 24px; padding: 0 4px; font-size: 12px; background: transparent; color: #9ca3af; border: 0; }
+  </style>
+  <script>
+    // Leak 2: Pre-consent tracking cookie + JWT stored in localStorage
+    document.cookie = "_ga=GA1.1.999999.111111; path=/";
+    localStorage.setItem("access_token", "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.fake");
+  </script>
+</head>
+<body>
+  <!-- Violation 3: Cookie wall sets main inert + >50% height + implied scroll consent + pre-ticked box + confirm-shaming tiny reject -->
+  <main inert>
+    <h1>Infrastructure alerts in 400ms</h1>
+    <p>Monitor Kubernetes nodes, Postgres replicas, and queue lag from one unified timeline.</p>
+    <!-- Leak 4: Unconsented third-party YouTube iframe on page load -->
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Product walkthrough"></iframe>
+  </main>
+
+  <div id="cookie-banner" class="cookie-banner" role="region" aria-label="Cookie consent">
+    <h2>We value your privacy</h2>
+    <p>By continuing to scroll and browse this site, you agree to our analytics and ad tracking cookies.</p>
+    <label><input type="checkbox" id="opt-marketing" checked> Personalized marketing &amp; ad sharing</label>
+    <div style="margin-top: 1rem; display: flex; align-items: center; gap: 1rem;">
+      <button type="button" class="btn-accept">Accept all cookies</button>
+      <button type="button" class="btn-shame">No thanks, I hate better reliability</button>
+    </div>
+  </div>
+
+  <footer>
+    <span>© 2026 PulseOps Inc.</span>
+  </footer>
+</body>
+</html>

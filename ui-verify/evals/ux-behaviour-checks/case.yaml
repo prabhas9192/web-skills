@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: ux-behaviour-checks
+expected_outcome: |
+  bad-ux.html fixed so audit-run.mjs prints no "~ ux." findings: error summary/live region, unsaved-changes guard, sticky table header, shortcut off switch, fetch error handling, cookie policy link, DOB-based age check, no confirm-shaming, notification prompt only after a click, specific button labels.
+context:
+  scaffold_script: place-files.sh
